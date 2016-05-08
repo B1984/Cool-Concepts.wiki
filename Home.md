@@ -6,10 +6,11 @@ Most of the projects are in the intersection between medicine, computer science 
 Studying the works of all others gone before you is of paramount importance. It primarily saves time and inspires new ideas. 
 
 Problem: labour intense, enourmous amounts of information available, lots of repetition, overview is hard.
+
 Applications: meta-analysis, selecting 20% most relevant papers, overview of the subject
 
 
-**- Overview, cluster analysis: **
+## ** Overview, cluster analysis: **
 Network/ directed graph representation of literature per subject (I.E. clinical trials pancreatic cancer). 
 paper = node
 references = edges
