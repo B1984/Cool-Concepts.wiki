@@ -12,9 +12,8 @@ Applications: meta-analysis, selecting 20% most relevant papers, overview of the
 
 ##  Overview, cluster analysis: 
 Network / directed graph representation of literature per subject (I.E. clinical trials pancreatic cancer). 
-paper = node
-
-references = edges
+- paper = node
+- references = edges
 
 
 list of starting papers (list of known important articles on the subject OR first few in google scolar of desired query)
@@ -25,17 +24,20 @@ list of starting papers (list of known important articles on the subject OR firs
 - convert to txt
 - parse references
 - add to n*n link matrix H. 
+
 rows:paper linking to other
 collum: papper linked from other
-Element H_ij_= 1/nrLinks paper i
---> refExpand(pares references)
+
+Element H_ij_= 1/nrLinks paper i 
+
+Recursion--> refExpand(pares references)
 Till termination criteria: I.E. abscence of relevant query terms
 
 - print 2D or 3D network map, collor code based on nr links, cluster simmilar papers
  
 
 
-
+-------------------------------------------------------------------------------------------------------------------
 
 -Natural language Processing								
 	Quid							
