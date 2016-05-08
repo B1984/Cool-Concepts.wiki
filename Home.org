@@ -41,8 +41,8 @@ Future: Start project with only a simple overview of the subject. Later on add r
 Natural language processing as strong potential to speed up analysis of patient records for retrospective research. 
 making use of high definition data on decisions of millions of doctors rather than a summary statistic displayed in a strongly selected patient cohort in studies.
 
-** Metaanalysis, spamm filter
-Systematic reviewing is a labour intensive process in which two reserachers independently asses abstracts who meet inclusion and exclusion criteria. 
+** Meta analysis, spamm filter
+Systematic reviewing is a mostly a labourious process in which two reserachers independently asses abstracts who meet inclusion and exclusion criteria. 
 
 A spamm filter like machine learning programm can assign a probability to each abstract based on (bag of words, date, citation index, etc.) that the abstract will be included in the final systematic review. The spamm filter like classifier can be trained on existing systematic reviews (search term in appendix offers to asses abstracts, final studies in review label the successes.) 
 
