@@ -10,14 +10,17 @@ Problem: labour intense, enourmous amounts of information available, lots of rep
 Applications: meta-analysis, selecting 20% most relevant papers, overview of the subject
 
 
-## ** Overview, cluster analysis: **
-Network/ directed graph representation of literature per subject (I.E. clinical trials pancreatic cancer). 
+##  Overview, cluster analysis: 
+Network / directed graph representation of literature per subject (I.E. clinical trials pancreatic cancer). 
 paper = node
+
 references = edges
 
 
 list of starting papers (list of known important articles on the subject OR first few in google scolar of desired query)
+
 **Recursive method: refExpand**
+
 - download article pdf (via uni proxy/ open access)
 - convert to txt
 - parse references
